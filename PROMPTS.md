@@ -59,4 +59,4 @@ Use the search-and-social skill. If more than one site is connected, ask which o
 Use the profile-check skill, then the linkedin-post skill. If more than one LinkedIn Page or profile is connected, ask which one before any numbers. Using Otto, check that profile the way a stranger would: what it says I do, who it is for, and the one next step. Then write one post in that voice from something the recent posts actually did. On a personal profile, Otto only sees posts it published: if there are none, say so and don't invent what they did. Don't publish it. If LinkedIn isn't connected, say so and tell me to connect it in Otto's settings (there is no connect link for it). End with one next step.
 ```
 
-**Next step to show at the end of the page:** A page edit, a blog draft or a Business Profile reply stays a draft until you say yes.
+**Next step to show at the end of the page:** These prompts only read. A page edit, a blog post or a Business Profile reply is published through Otto only after your yes. Posting the LinkedIn draft from prompt 7 through Otto is Otto Pro; on other plans you copy it and post it yourself.

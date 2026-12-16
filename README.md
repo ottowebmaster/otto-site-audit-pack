@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Otto site audit pack: the five website fixes worth the most visits this week" width="100%">
 </p>
 
-<h3 align="center">The five website fixes worth the most visits this week, from your own data.<br><sub>Works in Claude or ChatGPT once Otto is connected.</sub></h3>
+<h3 align="center">The five website fixes worth the most visits this week, from your own data.<br><sub>Free: the prompts and skills are MIT licensed, and connecting Otto costs nothing.<br>Built and tested on Claude. The prompts also work in ChatGPT with Otto connected.</sub></h3>
 
 <p align="center">
   <a href="https://ottowebmaster.com/mcp"><img src="https://img.shields.io/badge/Connect%20Otto%20to%20Claude-1E9CF3?style=for-the-badge" alt="Connect Otto to Claude"></a>
@@ -11,33 +11,34 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-6-0b0b0b" alt="6 skills">
-  <img src="https://img.shields.io/badge/prompts-6-0b0b0b" alt="6 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.6-0b0b0b" alt="version 0.1.6">
+  <img src="https://img.shields.io/badge/prompts-7-0b0b0b" alt="7 prompts">
+  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
 </p>
 
 ---
 
 **TL;DR**
 
-- **What:** 6 prompts and 6 skills that rank five website fixes from your own Search Console, Analytics, speed and Business Profile.
+- **What:** 7 prompts and 6 skills that rank five website fixes from your own Search Console, Analytics, speed and Business Profile.
 - **Why it's different:** The two 28-day windows don't share a day. A source that isn't connected is skipped. The audit doesn't invent five fixes from a thin site.
 - **What you get:** Five fixes in order, then a draft title, a speed note, or review replies you haven't sent.
 - **Start:** Connect Search Console or Analytics, then paste prompt 1 in [PROMPTS.md](PROMPTS.md).
+- **Cost:** free. The prompts and skills are MIT licensed, and connecting Otto to Claude or ChatGPT costs nothing. The few steps that need Otto Pro are named under [Good to know](#good-to-know).
 
 ## See it
 
 Ask for the two-minute site audit.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.png">
-  <img src="assets/result-light.png" alt="Demo site audit for Alex's plumbing: home title at position 8 with 1,200 impressions, an emergency page not indexed, and slow images on mobile">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
+  <img src="assets/result-light.webp" alt="Demo site audit for Alex's plumbing: home title at position 8 with 1,200 impressions, an emergency page not indexed, and slow images on mobile">
 </picture>
 
 Each fix comes back as a draft. The live page is unchanged.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.png">
-  <img src="assets/next-light.png" alt="Demo next steps for Alex's site: a draft home title, an indexing request that waits for a yes, and speed work after that">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/next-dark.webp">
+  <img src="assets/next-light.webp" alt="Demo next steps for Alex's site: a draft home title, an indexing request that waits for a yes, and speed work after that">
 </picture>
 
 The business in these pictures is invented. The numbers are demo data, not a customer.
@@ -83,7 +84,7 @@ The business in these pictures is invented. The numbers are demo data, not a cus
 
 ## The prompts
 
-6 prompts. The full text is in [PROMPTS.md](PROMPTS.md). Paste the first one before the rest.
+7 prompts. The full text is in [PROMPTS.md](PROMPTS.md). Paste the first one before the rest.
 
 | Prompt | What you get |
 | --- | --- |
@@ -93,11 +94,23 @@ The business in these pictures is invented. The numbers are demo data, not a cus
 | 4. Blog posts people are already searching for | five post ideas from searches you already show up for. |
 | 5. Local check for my Business Profile | the local numbers, draft review replies, and a short checklist. |
 | 6. My monthly search report | one page on how people found the site this month. |
+| 7. Just my LinkedIn | a profile check and one draft post, for when LinkedIn is all you have. |
+
+### More examples
+
+Prompt 2 rewrites the title of a page that is close to page one. The draft sits next to the current title, and the live page stays as it is (`site-audit`).
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.webp">
+  <img src="assets/title-light.webp" alt="Demo title rewrite for Alex's plumbing: the current title Plumbing services next to the draft Emergency plumber same-day, with the live page unchanged">
+</picture>
+
+Demo data again: Alex's company is invented.
 
 ## Good to know
 
 - **Read-only by default.** A post, a reply, a schedule or an ad change is shown first and waits for a yes.
-- **What needs Otto Pro:** A page edit, a blog draft or a Business Profile reply stays a draft until you say yes.
+- **What needs Otto Pro:** Only posting the LinkedIn draft from prompt 7 through Otto; on other plans you copy it and post it yourself. Everything else here only reads. A page edit, a blog post or a Business Profile reply is published through Otto only after your yes.
 - **Your numbers.** Comparisons use your own posts and your own recent weeks. A thin account is described as thin.
 - **Visuals are made in code** from your photos and posts. No generated faces.
 
@@ -106,7 +119,7 @@ The business in these pictures is invented. The numbers are demo data, not a cus
 <details>
 <summary><b>Do I need an Otto account?</b></summary>
 
-Yes. The audit reads the property you connected. If you only have LinkedIn, say so: this pack's site path doesn't apply, and it won't invent a website.
+Yes. The audit reads the property you connected. If you only have LinkedIn, use prompt 7. The site prompts don't apply, and nothing invents a website.
 </details>
 
 <details>
