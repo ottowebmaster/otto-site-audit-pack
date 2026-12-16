@@ -8,7 +8,7 @@
       "name": "otto-site-audit-pack",
       "source": "./",
       "description": "The five things worth fixing on your website this week, from your own Search Console, Analytics, speed and Business Profile data.",
-      "version": "0.1.7"
+      "version": "0.1.8"
     }
   ]
 }

@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-6-0b0b0b" alt="6 skills">
   <img src="https://img.shields.io/badge/prompts-7-0b0b0b" alt="7 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.7-0b0b0b" alt="version 0.1.7">
+  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
 </p>
 
 ---
@@ -31,7 +31,7 @@ Ask for the two-minute site audit.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/result-dark.webp">
-  <img src="assets/result-light.webp" alt="Demo site audit for Alex's plumbing: home title at position 8 with 1,200 impressions, an emergency page not indexed, and slow images on mobile">
+  <img src="assets/result-light.webp" alt="Demo site audit for Alex's plumbing: home title at position 8 with 12,400 impressions, an emergency page not indexed, and slow images on mobile">
 </picture>
 
 Each fix comes back as a draft. The live page is unchanged.
