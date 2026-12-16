@@ -1,0 +1,12 @@
+{
+  "name": "otto-site-audit-pack",
+  "version": "0.1.6",
+  "description": "The five things worth fixing on your website this week, from your own Search Console, Analytics, speed and Business Profile data.",
+  "author": {
+    "name": "Otto Webmaster",
+    "url": "https://ottowebmaster.com"
+  },
+  "license": "MIT",
+  "homepage": "https://ottowebmaster.com",
+  "repository": "https://github.com/ottowebmaster/otto-site-audit-pack"
+}
