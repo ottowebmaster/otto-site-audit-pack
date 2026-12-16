@@ -12,7 +12,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0b0b0b" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/skills-6-0b0b0b" alt="6 skills">
   <img src="https://img.shields.io/badge/prompts-7-0b0b0b" alt="7 prompts">
-  <img src="https://img.shields.io/badge/version-0.1.8-0b0b0b" alt="version 0.1.8">
+  <img src="https://img.shields.io/badge/version-0.1.9-0b0b0b" alt="version 0.1.9">
 </p>
 
 ---
@@ -119,7 +119,7 @@ Demo data again: Alex's company is invented.
 <details>
 <summary><b>Do I need an Otto account?</b></summary>
 
-Yes. The audit reads the property you connected. If you only have LinkedIn, use prompt 7. The site prompts don't apply, and nothing invents a website.
+Yes. The audit reads the property you connected. If you only have LinkedIn, use prompt 7. The site prompts don't apply, and nothing invents a website. Connecting Otto and reading your accounts is free on every plan.
 </details>
 
 <details>
@@ -140,6 +140,42 @@ The prompt asks which property before any numbers.
 That prompt says so and stops, or continues with the sources that are connected. It doesn't estimate rankings.
 </details>
 
+<details>
+<summary><b>What data does the site audit use?</b></summary>
+
+Search Console, Google Analytics, a mobile page-speed check and your Google Business Profile, from the property you connected. It doesn't crawl the site itself. A source that isn't connected is named and skipped.
+</details>
+
+<details>
+<summary><b>How is it different from a generic SEO checklist?</b></summary>
+
+It ranks at most five fixes by the visits at stake on your own site, comparing two 28-day windows that don't share a day. On a thin site it says so instead of inventing five fixes.
+</details>
+
+<details>
+<summary><b>Does it check my Google Business Profile?</b></summary>
+
+Yes, prompt 5: searches, calls and direction requests against the 28 days before, the keywords people use, and a draft reply for each review with no reply. Nothing is sent.
+</details>
+
+<details>
+<summary><b>Does it work for LinkedIn?</b></summary>
+
+Prompt 7 checks a LinkedIn Page or profile and drafts one post. A personal profile only shows posts Otto published, so it says so and doesn't invent reach. LinkedIn has no connect link: connect it in Otto's settings.
+</details>
+
+<details>
+<summary><b>Is the Site audit pack free?</b></summary>
+
+Yes. The prompts and skills are free and MIT licensed, and connecting Otto and reading your accounts is free on every plan. Posting, scheduling, comment auto-replies, the Otto app, and changing an ad, a budget or an audience through Otto are Otto Pro.
+</details>
+
+<details>
+<summary><b>Does it work in ChatGPT, and do I need Claude Code?</b></summary>
+
+The prompts work in Claude or ChatGPT with Otto connected, with nothing to install. The skills are for Claude, and you don't need Claude Code: in claude.ai or the desktop app, download the skill zips from the latest release and upload each one in Settings, Capabilities, Skills. In Claude Code, the two install commands above add the whole pack.
+</details>
+
 ## License
 
-MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More skills: [otto-content-skills](https://github.com/ottowebmaster/otto-content-skills).
+MIT. Made by [Otto Webmaster](https://ottowebmaster.com). More packs and skills: every public Otto repo is at [github.com/ottowebmaster](https://github.com/ottowebmaster).
